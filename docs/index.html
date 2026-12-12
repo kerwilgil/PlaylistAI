@@ -23,7 +23,7 @@
       </a>
       <nav aria-label="Principal">
         <a href="#que-hace">Producto</a>
-        <a href="#verificacion">Verificación</a>
+        <a href="#recorrido">Recorrido</a>
         <a href="#empezar">Empezar</a>
         <a href="#faq">Preguntas</a>
       </nav>
@@ -98,10 +98,149 @@
       </div>
     </section>
 
+    <section class="block" id="recorrido" aria-labelledby="recorrido-t">
+      <div class="wrap">
+        <header class="head">
+          <p class="kicker"><span>02</span>Recorrido</p>
+          <h2 id="recorrido-t">Las pantallas que vas a usar</h2>
+        </header>
+
+        <div class="tabs" role="tablist" aria-label="Pantallas de PlaylistAI">
+          <button role="tab" id="t-crear" aria-controls="p-crear" aria-selected="true">Crear con IA</button>
+          <button role="tab" id="t-agregar" aria-controls="p-agregar" aria-selected="false" tabindex="-1">Agregar</button>
+          <button role="tab" id="t-analizar" aria-controls="p-analizar" aria-selected="false" tabindex="-1">Analizar</button>
+          <button role="tab" id="t-ia" aria-controls="p-ia" aria-selected="false" tabindex="-1">IA Config</button>
+        </div>
+
+        <div class="panel" role="tabpanel" id="p-crear" aria-labelledby="t-crear">
+          <div class="panel-copy">
+            <h3>Describe el mood y elige cuántas</h3>
+            <p>La IA propone canciones y la app las verifica en Spotify mientras ves el avance.</p>
+            <ul class="checks">
+              <li>Nombre, descripción y de 5 a 50 canciones</li>
+              <li>Progreso en vivo de cada canción verificada</li>
+              <li>Los sustitutos del mismo artista quedan marcados</li>
+            </ul>
+          </div>
+          <figure class="window"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="mono">Crear con IA</span></div>
+            <div class="app" role="img" aria-label="Pantalla Crear Playlist con IA: nombre, descripción del mood, cantidad de canciones y el avance de la verificación en Spotify">
+              <div class="app-side" aria-hidden="true">
+                <p class="app-logo">Playlist<span>AI</span></p>
+                <span>Analizar Playlist</span><span class="on">Crear con IA</span><span>Agregar a playlist</span><span>IA Config</span>
+              </div>
+              <div class="app-main" aria-hidden="true">
+                <p class="app-title">Crear Playlist con IA</p>
+                <p class="app-sub">Describe el mood o tema y la IA genera la playlist perfecta directo en tu Spotify.</p>
+                <div class="app-card">
+                  <p class="app-label">Nombre de la playlist</p>
+                  <p class="app-input">Late Night Coding · Dark Mode</p>
+                  <p class="app-label">Describe el mood / concepto</p>
+                  <p class="app-input tall">Música instrumental oscura y profunda para programar de noche. Deep techno, ambient, post-rock sin voces.</p>
+                  <p class="app-label">Cantidad de canciones</p>
+                  <p class="app-input num">15</p>
+                  <span class="app-btn">Generar Playlist</span>
+                </div>
+                <p class="app-status"><i class="dot-load"></i>Verificando canciones en Spotify… 9/15</p>
+                <div class="app-results">
+                  <p><b class="ok">✓</b><em></em></p>
+                  <p><b class="ok">✓</b><em class="w2"></em></p>
+                  <p><b class="ok">✓</b><em class="w3"></em><small>· sustituto (mismo artista)</small></p>
+                </div>
+              </div>
+            </div>
+          </figure>
+        </div>
+
+        <div class="panel" role="tabpanel" id="p-agregar" aria-labelledby="t-agregar">
+          <div class="panel-copy">
+            <h3>Suma canciones a una lista tuya</h3>
+            <p>Pega el link y di qué quieres agregarle.</p>
+            <ul class="checks">
+              <li>No duplica las canciones que ya tiene</li>
+              <li>De 1 a 50 canciones nuevas por pedido</li>
+              <li>Mismo control de catálogo que al crear</li>
+            </ul>
+          </div>
+          <figure class="window"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="mono">Agregar a playlist</span></div>
+            <div class="app" role="img" aria-label="Pantalla Agregar a una playlist: link de tu playlist, qué canciones agregar y cuántas">
+              <div class="app-side" aria-hidden="true">
+                <p class="app-logo">Playlist<span>AI</span></p>
+                <span>Analizar Playlist</span><span>Crear con IA</span><span class="on">Agregar a playlist</span><span>IA Config</span>
+              </div>
+              <div class="app-main" aria-hidden="true">
+                <p class="app-title">Agregar a una playlist</p>
+                <p class="app-sub">Pega el link de una playlist tuya y describe qué canciones agregarle. La IA las suma sin duplicar las que ya tiene.</p>
+                <div class="app-card">
+                  <p class="app-label">Link de tu playlist</p>
+                  <p class="app-input">https://open.spotify.com/playlist/...</p>
+                  <p class="app-label">¿Qué canciones quieres agregar?</p>
+                  <p class="app-input tall">Súmale 10 temas más de deep house melódico, suaves y nocturnos, estilo Lane 8 y Yotto.</p>
+                  <p class="app-label">Cuántas agregar</p>
+                  <p class="app-input num">10</p>
+                  <span class="app-btn">Agregar canciones</span>
+                </div>
+              </div>
+            </div>
+          </figure>
+        </div>
+
+        <div class="panel" role="tabpanel" id="p-analizar" aria-labelledby="t-analizar">
+          <div class="panel-copy">
+            <h3>Una segunda opinión sobre tu lista</h3>
+            <p>Pega el link de cualquier playlist y la IA detecta qué mejorar.</p>
+            <ul class="checks">
+              <li>Hasta 3 canciones para quitar y 8 para añadir</li>
+              <li>Cada sugerencia con su razón</li>
+              <li>Aplicas solo los cambios que marques</li>
+            </ul>
+          </div>
+          <figure class="window"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="mono">Analizar Playlist</span></div>
+            <img src="assets/playlistai-analizar.png" width="1584" height="720" loading="lazy" alt="Pantalla Analizar Playlist con el campo para pegar el link de una playlist de Spotify">
+          </figure>
+        </div>
+
+        <div class="panel" role="tabpanel" id="p-ia" aria-labelledby="t-ia">
+          <div class="panel-copy">
+            <h3>Elige cómo accedes a la IA</h3>
+            <p>Con una suscripción que ya usas o con tus propias claves.</p>
+            <ul class="checks">
+              <li>Claude Code o Codex con tu sesión local</li>
+              <li>Anthropic, OpenAI o NVIDIA NIM con clave de API</li>
+              <li>Eliges el modelo y el tema de la interfaz</li>
+            </ul>
+          </div>
+          <figure class="window"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="mono">IA Config</span></div>
+            <div class="app" role="img" aria-label="Pantalla Configuración de IA: modo de acceso por suscripción local o API y lista de proveedores">
+              <div class="app-side" aria-hidden="true">
+                <p class="app-logo">Playlist<span>AI</span></p>
+                <span>Analizar Playlist</span><span>Crear con IA</span><span>Agregar a playlist</span><span class="on">IA Config</span>
+              </div>
+              <div class="app-main" aria-hidden="true">
+                <p class="app-title">Configuración de IA</p>
+                <p class="app-sub">Elige cómo acceder a la IA y qué modelo se usará para analizar y crear playlists.</p>
+                <div class="app-card">
+                  <p class="app-section">Modo de acceso</p>
+                  <div class="app-modes">
+                    <p class="on"><b>Suscripción local</b>Usa tu sesión de Claude Code o Codex. No requiere guardar una API key en PlaylistAI.</p>
+                    <p><b>API</b>Usa Anthropic, OpenAI o NVIDIA con las claves configuradas en el archivo .env.</p>
+                  </div>
+                </div>
+                <div class="app-card">
+                  <p class="app-section">Proveedor</p>
+                  <p class="app-prov on"><i></i><span><b>Claude Code</b>Sesión de Claude Code activa</span><em>✓ Sesión activa</em></p>
+                  <p class="app-prov off"><i></i><span><b>Codex</b>Inicia sesión con: codex login</span><em>No disponible</em></p>
+                </div>
+              </div>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
     <section class="block" id="verificacion" aria-labelledby="verificacion-t">
       <div class="wrap verify-grid">
         <header class="head">
-          <p class="kicker"><span>02</span>Verificación</p>
+          <p class="kicker"><span>03</span>Verificación</p>
           <h2 id="verificacion-t">Ninguna canción inventada llega a tu lista</h2>
           <p class="sub">La IA sugiere; el catálogo de Spotify decide. Así se arma cada playlist.</p>
           <ul class="checks">
@@ -126,7 +265,7 @@
     <section class="block" id="empezar" aria-labelledby="empezar-t">
       <div class="wrap">
         <header class="head">
-          <p class="kicker"><span>03</span>Cómo empezar</p>
+          <p class="kicker"><span>04</span>Cómo empezar</p>
           <h2 id="empezar-t">Descárgala, conéctala y pide tu primera lista</h2>
           <p class="sub">Necesitas una cuenta de Spotify y una forma de usar IA: una clave de API o Claude Code o Codex en tu equipo.</p>
         </header>
@@ -168,7 +307,7 @@ bash start.sh        # macOS, Linux o WSL
     <section class="block" id="privacidad" aria-labelledby="privacidad-t">
       <div class="wrap">
         <header class="head">
-          <p class="kicker"><span>04</span>IA y privacidad</p>
+          <p class="kicker"><span>05</span>IA y privacidad</p>
           <h2 id="privacidad-t">Tu IA, tus claves, tu equipo</h2>
         </header>
         <div class="private-grid">
@@ -196,7 +335,7 @@ bash start.sh        # macOS, Linux o WSL
     <section class="block" id="faq" aria-labelledby="faq-t">
       <div class="wrap faq-grid">
         <header class="head">
-          <p class="kicker"><span>05</span>Preguntas</p>
+          <p class="kicker"><span>06</span>Preguntas</p>
           <h2 id="faq-t">Preguntas frecuentes</h2>
           <p class="sub">¿Falta algo? Pregúntalo en <a href="https://github.com/kerwilgil/PlaylistAI/issues">GitHub</a>.</p>
         </header>
@@ -240,6 +379,7 @@ bash start.sh        # macOS, Linux o WSL
           <h4>Producto</h4>
           <ul>
             <li><a href="#que-hace">Qué hace</a></li>
+            <li><a href="#recorrido">Recorrido</a></li>
             <li><a href="#verificacion">Verificación</a></li>
             <li><a href="#empezar">Cómo empezar</a></li>
             <li><a href="#faq">Preguntas</a></li>
@@ -271,5 +411,27 @@ bash start.sh        # macOS, Linux o WSL
     </div>
     <p class="wordmark" aria-hidden="true">playlistai</p>
   </footer>
+  <script>
+    (function () {
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+      function show(tab, focus) {
+        tabs.forEach(function (t) {
+          var on = t === tab;
+          t.setAttribute('aria-selected', on);
+          t.tabIndex = on ? 0 : -1;
+          document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+        });
+        if (focus) tab.focus();
+      }
+      tabs.forEach(function (t, i) {
+        t.addEventListener('click', function () { show(t); });
+        t.addEventListener('keydown', function (e) {
+          var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+          if (d) show(tabs[(i + d + tabs.length) % tabs.length], true);
+        });
+      });
+      show(tabs[0]);
+    })();
+  </script>
 </body>
 </html>
