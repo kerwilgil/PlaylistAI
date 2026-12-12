@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PlaylistAI · Describe la música, recibe la playlist en tu Spotify</title>
+  <meta name="description" content="PlaylistAI convierte una idea, un mood o una actividad en una playlist real de Spotify. La IA propone canciones y cada una se verifica en el catálogo antes de añadirla. Código abierto (MIT), corre en tu equipo.">
+  <meta property="og:title" content="PlaylistAI · Describe la música, recibe la playlist en tu Spotify">
+  <meta property="og:description" content="Crea, amplía y analiza playlists de Spotify con IA. Solo canciones verificadas. Local-first y de código abierto.">
+  <meta name="theme-color" content="#08090a">
+  <link rel="icon" href="assets/playlistai-icon-128.png">
+  <link rel="stylesheet" href="landing.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="brand" href="#">
+        <img src="assets/playlistai-icon-128.png" alt="" width="28" height="28">
+        <span>Playlist<b>AI</b></span>
+      </a>
+      <nav aria-label="Principal">
+        <a href="#que-hace">Producto</a>
+        <a href="#verificacion">Verificación</a>
+        <a href="#empezar">Empezar</a>
+        <a href="#faq">Preguntas</a>
+      </nav>
+      <div class="top-actions">
+        <a class="pill" href="https://github.com/kerwilgil/PlaylistAI">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          GitHub
+        </a>
+        <a class="btn primary sm" href="#empezar">Descargar <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero">
+      <div class="wrap hero-copy">
+        <p class="eyebrow"><span class="spark" aria-hidden="true"></span>Código abierto · MIT · versión 1.2.0</p>
+        <h1>Describe la música. <span>Recibe la playlist en tu Spotify.</span></h1>
+        <p class="lede">Escribe un mood, una actividad o una idea. La IA propone canciones, PlaylistAI comprueba cada una en el catálogo de Spotify y crea la lista solo con las que existen de verdad. Todo corre en tu equipo.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/kerwilgil/PlaylistAI/releases/download/v1.2.0/PlaylistAI-1.2.0-Windows-x64.zip">Descargar para Windows <span aria-hidden="true">↓</span></a>
+          <a class="btn primary" href="https://github.com/kerwilgil/PlaylistAI/releases/download/v1.2.0/PlaylistAI-1.2.0-macOS-arm64.zip">Descargar para macOS <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="alt">
+          <span>¿Prefieres el código?</span>
+          <a class="pill" href="https://github.com/kerwilgil/PlaylistAI">Ver el repositorio <span class="mono">kerwilgil/PlaylistAI</span></a>
+        </div>
+        <p class="meta mono">Windows 10/11 x64 <span aria-hidden="true">/</span> Mac con Apple Silicon <span aria-hidden="true">/</span> Linux desde el código</p>
+      </div>
+
+      <div class="wrap">
+        <figure class="window hero-shot">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="mono">127.0.0.1:5000 · PlaylistAI</span></div>
+          <img src="assets/playlistai-analizar.png" width="1584" height="720" alt="Pantalla Analizar Playlist de PlaylistAI: menú lateral con Analizar Playlist, Crear con IA, Agregar a playlist e IA Config, y un campo para pegar el link de una playlist de Spotify">
+        </figure>
+      </div>
+    </section>
+
+    <section class="block" id="que-hace" aria-labelledby="que-hace-t">
+      <div class="wrap">
+        <header class="head">
+          <p class="kicker"><span>01</span>Qué hace</p>
+          <h2 id="que-hace-t">Tres formas de trabajar tus playlists</h2>
+          <p class="sub">Las mismas tres secciones que verás en la app.</p>
+        </header>
+        <div class="cards">
+          <article class="card">
+            <p class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></p>
+            <h3>Crear con IA <span>De una frase a una lista nueva.</span></h3>
+            <ul>
+              <li>Pon nombre, describe el mood y elige de 5 a 50 canciones</li>
+              <li>Respeta “instrumental”, “sin remixes” y “sin versiones live”</li>
+              <li>Progreso en vivo mientras verifica cada canción</li>
+            </ul>
+          </article>
+          <article class="card">
+            <p class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></p>
+            <h3>Agregar a playlist <span>Amplía una lista que ya tienes.</span></h3>
+            <ul>
+              <li>Pega el link de tu playlist y di qué quieres sumarle</li>
+              <li>La IA añade canciones sin duplicar las que ya están</li>
+              <li>Mismo control de catálogo que al crear</li>
+            </ul>
+          </article>
+          <article class="card">
+            <p class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></p>
+            <h3>Analizar Playlist <span>Una segunda opinión sobre tu lista.</span></h3>
+            <ul>
+              <li>Evalúa si cada canción encaja con el concepto</li>
+              <li>Sugiere hasta 3 para quitar y 8 para añadir, con su razón</li>
+              <li>Un resumen breve del análisis</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="verificacion" aria-labelledby="verificacion-t">
+      <div class="wrap verify-grid">
+        <header class="head">
+          <p class="kicker"><span>02</span>Verificación</p>
+          <h2 id="verificacion-t">Ninguna canción inventada llega a tu lista</h2>
+          <p class="sub">La IA sugiere; el catálogo de Spotify decide. Así se arma cada playlist.</p>
+          <ul class="checks">
+            <li>Búsquedas en paralelo, cinco a la vez</li>
+            <li>Coincidencia real de artista, no solo de título</li>
+            <li>Ignora acentos, paréntesis y puntuación al comparar</li>
+          </ul>
+        </header>
+        <div class="tracklist" role="list" aria-label="Pasos para crear una playlist">
+          <div class="track-head" aria-hidden="true"><span>#</span><span>Paso</span><span>Estado</span></div>
+          <div class="track" role="listitem"><span class="n mono">1</span><div><h3>Tu idea</h3><p>Mood, género, actividad o concepto, en tus palabras.</p></div><span class="chip">Entrada</span></div>
+          <div class="track" role="listitem"><span class="n mono">2</span><div><h3>La IA propone candidatos</h3><p>Pide un lote de canciones algo mayor que el objetivo.</p></div><span class="chip">IA</span></div>
+          <div class="track now" role="listitem"><span class="n"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span class="sr">3</span></span><div><h3>Búsqueda en Spotify</h3><p>Cada sugerencia se busca en el catálogo real, en paralelo.</p></div><span class="chip live">Verificando</span></div>
+          <div class="track" role="listitem"><span class="n mono">4</span><div><h3>Validación estricta</h3><p>Solo pasa si coinciden el título y el artista.</p></div><span class="chip ok">Verificada</span></div>
+          <div class="track" role="listitem"><span class="n mono">5</span><div><h3>Sustituto honesto</h3><p>Si el título no existe, usa una canción real del mismo artista y la marca como sustituto.</p></div><span class="chip warn">Sustituto</span></div>
+          <div class="track" role="listitem"><span class="n mono">6</span><div><h3>Rondas hasta completar</h3><p>Pide más sin repetir lo ya intentado, hasta 12 rondas o el límite de tiempo.</p></div><span class="chip">Rondas</span></div>
+          <div class="track" role="listitem"><span class="n mono">7</span><div><h3>Playlist en tu Spotify</h3><p>Se crea solo con canciones verificadas.</p></div><span class="chip ok">Lista</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="empezar" aria-labelledby="empezar-t">
+      <div class="wrap">
+        <header class="head">
+          <p class="kicker"><span>03</span>Cómo empezar</p>
+          <h2 id="empezar-t">Descárgala, conéctala y pide tu primera lista</h2>
+          <p class="sub">Necesitas una cuenta de Spotify y una forma de usar IA: una clave de API o Claude Code o Codex en tu equipo.</p>
+        </header>
+        <div class="start-grid">
+          <ol class="steps">
+            <li><p class="mono">Paso 01</p><h3>Crea tu app de Spotify</h3><p>En el panel de desarrolladores de Spotify, añade como Redirect URI exactamente <code>http://127.0.0.1:5000/callback</code> y agrega tu cuenta en User Management.</p></li>
+            <li><p class="mono">Paso 02</p><h3>Completa el archivo .env</h3><p>Pon el Client ID y el Client Secret en <code>.env</code>. La app de escritorio lo crea en su primer arranque; desde el código, copia <code>.env.example</code>.</p></li>
+            <li><p class="mono">Paso 03</p><h3>Elige tu IA y crea</h3><p>Pon una clave de Anthropic, OpenAI o NVIDIA NIM, o usa la suscripción local de Claude Code o Codex. Luego abre <code>127.0.0.1:5000</code> y conecta Spotify.</p></li>
+          </ol>
+          <div class="options">
+            <div class="option-pair">
+              <article class="option featured">
+                <p class="tag">Windows 10/11 · x64</p>
+                <h3>Windows</h3>
+                <p>Extrae el ZIP y ejecuta <code>PlaylistAI.exe</code>. Tu <code>.env</code> queda junto al ejecutable.</p>
+                <a class="btn primary" href="https://github.com/kerwilgil/PlaylistAI/releases/download/v1.2.0/PlaylistAI-1.2.0-Windows-x64.zip">Descargar ZIP <span aria-hidden="true">↓</span></a>
+              </article>
+              <article class="option featured">
+                <p class="tag">Apple Silicon · arm64</p>
+                <h3>macOS</h3>
+                <p>Mueve <code>PlaylistAI.app</code> a Aplicaciones. Sin notarizar: la primera vez, clic derecho y Abrir.</p>
+                <a class="btn primary" href="https://github.com/kerwilgil/PlaylistAI/releases/download/v1.2.0/PlaylistAI-1.2.0-macOS-arm64.zip">Descargar ZIP <span aria-hidden="true">↓</span></a>
+              </article>
+            </div>
+            <article class="option" id="codigo">
+              <h3>Desde el código</h3>
+              <p>Windows, macOS, Linux o WSL. Si tienes <code>uv</code>, los lanzadores lo usan; si no, crean un <code>.venv</code> con pip.</p>
+<pre><code>git clone https://github.com/kerwilgil/PlaylistAI.git
+cd PlaylistAI
+bash start.sh        # macOS, Linux o WSL
+.\start.ps1          # Windows PowerShell</code></pre>
+              <a class="link" href="https://github.com/kerwilgil/PlaylistAI#setup-local-detallado">Guía completa <span aria-hidden="true">→</span></a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="privacidad" aria-labelledby="privacidad-t">
+      <div class="wrap">
+        <header class="head">
+          <p class="kicker"><span>04</span>IA y privacidad</p>
+          <h2 id="privacidad-t">Tu IA, tus claves, tu equipo</h2>
+        </header>
+        <div class="private-grid">
+          <ul class="checks big">
+            <li>La app escucha solo en <code>127.0.0.1:5000</code>. Se conecta a la API de Spotify y al proveedor de IA que elijas, y a nada más.</li>
+            <li>Tus credenciales viven en <code>.env</code>, fuera del ejecutable y fuera del repositorio.</li>
+            <li>Los tokens de Spotify se guardan solo en la memoria del proceso. Al reiniciar la app, vuelves a conectar.</li>
+            <li>Sin telemetría, sin analíticas y sin cuentas propias.</li>
+          </ul>
+          <table class="providers">
+            <caption>Proveedores de IA</caption>
+            <thead><tr><th scope="col">Proveedor</th><th scope="col">Necesita</th></tr></thead>
+            <tbody>
+              <tr><td>Anthropic (Claude)</td><td>Clave de API</td></tr>
+              <tr><td>OpenAI</td><td>Clave de API</td></tr>
+              <tr><td>NVIDIA NIM</td><td>Clave de API</td></tr>
+              <tr><td>Claude Code</td><td>El CLI con tu sesión</td></tr>
+              <tr><td>Codex</td><td>El CLI con tu sesión</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="faq" aria-labelledby="faq-t">
+      <div class="wrap faq-grid">
+        <header class="head">
+          <p class="kicker"><span>05</span>Preguntas</p>
+          <h2 id="faq-t">Preguntas frecuentes</h2>
+          <p class="sub">¿Falta algo? Pregúntalo en <a href="https://github.com/kerwilgil/PlaylistAI/issues">GitHub</a>.</p>
+        </header>
+        <div class="faq">
+          <details><summary>¿PlaylistAI es gratis?</summary><p>Sí. Es código abierto bajo licencia MIT. Si usas un proveedor por API, ese proveedor cobra según su propio plan.</p></details>
+          <details><summary>¿Cómo evita canciones que no existen?</summary><p>Cada sugerencia de la IA se busca en el catálogo de Spotify y solo entra si coinciden el título y el artista. Si el título no existe, usa una canción real del mismo artista y la marca como sustituto.</p></details>
+          <details><summary>¿Necesito una clave de API de IA?</summary><p>No necesariamente. Si ya tienes Claude Code o Codex instalados y con tu sesión iniciada, elige Suscripción local en IA Config. PlaylistAI usa esa sesión y no guarda sus credenciales.</p></details>
+          <details><summary>¿Por qué falla el inicio de sesión con Spotify?</summary><p>Revisa dos cosas en tu app de Spotify: que el Redirect URI sea exactamente <code>http://127.0.0.1:5000/callback</code> (no <code>localhost</code>) y que tu cuenta esté añadida en User Management, porque las apps nuevas están en Development Mode.</p></details>
+          <details><summary>¿Puedo pedir reglas como “sin voces”?</summary><p>Sí. Detecta en tu descripción pedidos de instrumental o sin voces, sin remixes y sin versiones en vivo, y filtra las canciones con esas reglas.</p></details>
+          <details><summary>¿Por qué macOS me pide autorizar la app?</summary><p>La app tiene firma ad hoc y no está notarizada. La primera vez, haz clic derecho y Abrir, o ve a Ajustes del Sistema, Privacidad y seguridad, y pulsa Abrir igualmente. En Macs Intel, compílala con <code>scripts/build_macos.sh</code>.</p></details>
+          <details><summary>¿Dónde se guardan mis credenciales?</summary><p>En Windows, en el <code>.env</code> junto al ejecutable. En macOS, en <code>~/Library/Application Support/PlaylistAI/.env</code>. Nunca se incluyen en el binario.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="cta">
+          <p class="kicker">Tu próxima playlist empieza con una frase</p>
+          <h2>Pide la música. Recibe solo canciones que existen.</h2>
+          <p class="sub">Gratis y de código abierto. Corre en tu equipo.</p>
+          <div class="actions center">
+            <a class="btn primary" href="https://github.com/kerwilgil/PlaylistAI/releases/download/v1.2.0/PlaylistAI-1.2.0-Windows-x64.zip">Descargar para Windows <span aria-hidden="true">↓</span></a>
+            <a class="btn primary" href="https://github.com/kerwilgil/PlaylistAI/releases/download/v1.2.0/PlaylistAI-1.2.0-macOS-arm64.zip">Descargar para macOS <span aria-hidden="true">↓</span></a>
+            <a class="btn" href="https://github.com/kerwilgil/PlaylistAI">Ver el código</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <a class="brand" href="#"><img src="assets/playlistai-icon-128.png" alt="" width="28" height="28"><span>Playlist<b>AI</b></span></a>
+          <p>Crea, amplía y analiza playlists de Spotify con IA, solo con canciones verificadas.</p>
+          <p class="mono">MIT · Local-first · Kerwil Gil</p>
+        </div>
+        <div>
+          <h4>Producto</h4>
+          <ul>
+            <li><a href="#que-hace">Qué hace</a></li>
+            <li><a href="#verificacion">Verificación</a></li>
+            <li><a href="#empezar">Cómo empezar</a></li>
+            <li><a href="#faq">Preguntas</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Documentación</h4>
+          <ul>
+            <li><a href="https://github.com/kerwilgil/PlaylistAI#readme">README</a></li>
+            <li><a href="https://github.com/kerwilgil/PlaylistAI/blob/main/README.en.md">README in English</a></li>
+            <li><a href="https://github.com/kerwilgil/PlaylistAI/blob/main/docs/AI_CASE_STUDY.md">Caso de estudio</a></li>
+            <li><a href="https://github.com/kerwilgil/PlaylistAI/blob/main/CHANGELOG.md">Cambios</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Proyecto</h4>
+          <ul>
+            <li><a href="https://github.com/kerwilgil/PlaylistAI">Repositorio</a></li>
+            <li><a href="https://github.com/kerwilgil/PlaylistAI/releases/tag/v1.2.0">Versión 1.2.0</a></li>
+            <li><a href="https://github.com/kerwilgil/PlaylistAI/issues">Reportar un problema</a></li>
+            <li><a href="https://github.com/kerwilgil/PlaylistAI/blob/main/LICENSE">Licencia MIT</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="legal">
+        <p>© 2026 Kerwil Gil. Código bajo licencia <a href="https://github.com/kerwilgil/PlaylistAI/blob/main/LICENSE">MIT</a>.</p>
+        <p>PlaylistAI es un proyecto independiente que usa la API web de Spotify. Spotify es una marca de Spotify AB.</p>
+      </div>
+    </div>
+    <p class="wordmark" aria-hidden="true">playlistai</p>
+  </footer>
+</body>
+</html>
