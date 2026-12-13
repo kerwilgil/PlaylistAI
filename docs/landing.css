@@ -484,13 +484,13 @@ code {
 
 /* Pantallas de la app recreadas con sus textos reales */
 .app { --a-bg: #0a0a0a; --a-side: #111; --a-card: #161616; --a-raised: #1a1a1a; --a-line: rgb(255 255 255 / 0.07); --a-text: #f1f1f1; --a-sec: #a0a0a0; --a-mut: #7a7a7a; --a-green: #1db954;
-  display: grid; grid-template-columns: 9.5rem 1fr; background: var(--a-bg); color: var(--a-text); font-size: 0.78rem; line-height: 1.45; text-align: left; height: 26rem; overflow: hidden; }
+  display: grid; grid-template-columns: 9.5rem 1fr; background: var(--a-bg); color: var(--a-text); font-size: 0.78rem; line-height: 1.45; text-align: left; height: 31rem; overflow: hidden; }
 .app p { margin: 0; }
 .app-side { background: var(--a-side); border-right: 1px solid var(--a-line); padding: 1rem 0.6rem; display: flex; flex-direction: column; gap: 0.2rem; }
 .app-logo { font-weight: 700; font-size: 0.85rem; padding: 0 0.4rem 0.9rem; }
 .app-logo span { color: var(--a-green); }
-.app-side span { padding: 0.45rem 0.5rem; border-radius: 6px; color: var(--a-sec); font-weight: 500; font-size: 0.72rem; }
-.app-side span.on { background: rgb(29 185 84 / 0.12); color: var(--a-green); }
+.app-side > span { padding: 0.45rem 0.5rem; border-radius: 6px; color: var(--a-sec); font-weight: 500; font-size: 0.72rem; }
+.app-side > span.on { background: rgb(29 185 84 / 0.12); color: var(--a-green); }
 .app-main { padding: 1.1rem 1.25rem; overflow: hidden; }
 .app-title { font-size: 1.15rem; font-weight: 700; letter-spacing: -0.02em; }
 .app-sub { color: var(--a-sec); margin: 0.2rem 0 0.8rem !important; font-size: 0.74rem; }
