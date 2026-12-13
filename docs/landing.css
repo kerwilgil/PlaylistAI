@@ -484,7 +484,7 @@ code {
 
 /* Pantallas de la app recreadas con sus textos reales */
 .app { --a-bg: #0a0a0a; --a-side: #111; --a-card: #161616; --a-raised: #1a1a1a; --a-line: rgb(255 255 255 / 0.07); --a-text: #f1f1f1; --a-sec: #a0a0a0; --a-mut: #7a7a7a; --a-green: #1db954;
-  display: grid; grid-template-columns: 9.5rem 1fr; background: var(--a-bg); color: var(--a-text); font-size: 0.78rem; line-height: 1.45; text-align: left; height: 31rem; overflow: hidden; }
+  display: grid; grid-template-columns: 9.5rem 1fr; background: var(--a-bg); color: var(--a-text); font-size: 0.78rem; line-height: 1.45; text-align: left; height: 33rem; overflow: hidden; }
 .app p { margin: 0; }
 .app-side { background: var(--a-side); border-right: 1px solid var(--a-line); padding: 1rem 0.6rem; display: flex; flex-direction: column; gap: 0.2rem; }
 .app-logo { font-weight: 700; font-size: 0.85rem; padding: 0 0.4rem 0.9rem; }
